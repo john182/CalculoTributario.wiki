@@ -1,4 +1,4 @@
-**Para calcular o COFINS é preciso apenas instanciar as seguintes classes.**
+**Para calcular o DIFAL é preciso apenas instanciar as seguintes classes.**
 
 ***
 ITributavel tributos = new ITributavel();
