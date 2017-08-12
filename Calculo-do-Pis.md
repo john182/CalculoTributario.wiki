@@ -1,5 +1,8 @@
 Para calcular o PIS é preciso apenas instanciar as seguintes classes.
 
+***
+
+`
   ITributavel tributos = new ITributavel();
   tributos.setQuantidadeProduto(BigDecimal.ONE);
   tributos.setPercentualCofins(BigDecimal.valueOf(1.65));
@@ -12,3 +15,5 @@ Para calcular o PIS é preciso apenas instanciar as seguintes classes.
   BigDecimal valor = resultado.getValor();
   BigDecimal baseCalculoTest = BigDecimal.valueOf(1000);
   BigDecimal valorTest = BigDecimal.valueOf(16.50).setScale(2);
+
+`
